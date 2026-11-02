@@ -23,7 +23,7 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 ## Official statistics and macroeconomics
 
 - [National Bureau of Statistics database (国家数据)](https://data.stats.gov.cn/) 🆓 🧰: 3,300+ tables of national, provincial and city data (GDP, CPI/PPI by category, industry, retail, investment, population, wages), monthly to annual, often going back decades. Has an English version. Downloads need an account; queries don't. Tip: price tables state their base in the name, e.g. `(上年同月=100)` = same month last year is 100. [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/china-official-statistics-english) · [Export tool](https://apify.com/sinodata/china-statistics-database)
-- [NBS monthly releases (统计数据发布)](https://www.stats.gov.cn/sj/zxfb/) 🆓 🧰: the CPI, PPI and PMI press releases with every component. [Export tool with English names](https://apify.com/sinodata/china-cpi-ppi-pmi)
+- [NBS monthly releases (统计数据发布)](https://www.stats.gov.cn/sj/zxfb/) 🆓 🧰: the CPI, PPI and PMI press releases with every component. Ready-made CSV since 2021 with English names on [Hugging Face](https://huggingface.co/datasets/showlcw/china-cpi-ppi-pmi) and [Kaggle](https://www.kaggle.com/datasets/showlcw/china-cpi-ppi-and-pmi-monthly-english). [Export tool](https://apify.com/sinodata/china-cpi-ppi-pmi)
 - [70-city new and second-hand home price index](https://www.stats.gov.cn/sj/zxfb/) 🆓 🧰: monthly, month-on-month and year-on-year. [Export tool](https://apify.com/sinodata/china-house-price-index)
 
 ## Prices and markets
