@@ -47,7 +47,7 @@ Most Chinese sources are in Chinese only, change without notice, and behave diff
 
 ## Social media and trends
 
-- **Hot lists (热榜)** 🆓 🧰: Weibo hot search, Douyin, Baidu, Zhihu, Toutiao, Bilibili, Kuaishou, Tieba and more publish their trending lists publicly. [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/china-trending-topics-api) · [Export tool (20+ lists)](https://apify.com/sinodata/china-trending-topics) · [Douyin hot search](https://apify.com/sinodata/douyin-hot-search)
+- **Hot lists (热榜)** 🆓 🧰: Weibo hot search, Douyin, Baidu, Zhihu, Toutiao, Bilibili, Kuaishou, Tieba and more publish their trending lists publicly. Hourly history of 22 lists as CSV on [Hugging Face](https://huggingface.co/datasets/showlcw/china-trending-topics-hourly) and [Kaggle](https://www.kaggle.com/datasets/showlcw/china-trending-topics-hourly-weibo-douyin-baidu). [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/china-trending-topics-api) · [Export tool (20+ lists)](https://apify.com/sinodata/china-trending-topics) · [Douyin hot search](https://apify.com/sinodata/douyin-hot-search)
 - [Weibo (微博)](https://weibo.com/) 🆓 🧰: hot search, posts, comments with IP region, profiles; keyword search shows the first page of each tab without login. [Guide](https://china-data-guide.sheetsnap.workers.dev/guides/weibo-brand-monitoring) · [Export tool](https://apify.com/sinodata/weibo-scraper)
 - [Bilibili (B站)](https://www.bilibili.com/) 🆓 🧰: videos, comments, danmaku (bullet comments) and creator search. [Export tool](https://apify.com/sinodata/bilibili-scraper)
 - [Douban (豆瓣)](https://www.douban.com/) 🆓 🧰: film, TV and book ratings, short and long reviews, Top 250. [Export tool](https://apify.com/sinodata/douban-scraper)
